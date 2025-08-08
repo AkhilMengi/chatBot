@@ -40,7 +40,7 @@ function App() {
     setLoading(true);
 
     try {
-      const res = await axios.post('http://localhost:3000/api/chatBot', {
+      const res = await axios.post('/api/chatBot', {
         messages: newMessages,
       });
       const aiMessage = res.data;
